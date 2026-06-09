@@ -1,0 +1,63 @@
+body{
+  font-family: Poppins, sans-serif;
+  background: #fff7fb;
+}
+
+.text-pink{
+  color: #ff3d8d;
+}
+
+.hero{
+  height: 500px;
+  background:
+  linear-gradient(rgba(255,255,255,0.7),
+  rgba(255,255,255,0.7)),
+  url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?q=80&w=1200');
+
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  align-items: center;
+}
+
+.hero h1{
+  font-size: 60px;
+  color: #ff3d8d;
+}
+
+.btn-pink{
+  background: #ff3d8d;
+  color: white;
+  border-radius: 30px;
+  padding: 10px 25px;
+}
+
+.btn-pink:hover{
+  background: #ff1f7a;
+  color: white;
+}
+
+.product-card{
+  border: none;
+  border-radius: 20px;
+  overflow: hidden;
+  transition: 0.3s;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.product-card:hover{
+  transform: translateY(-8px);
+}
+
+.product-card img{
+  height: 250px;
+  object-fit: cover;
+}
+
+.footer{
+  background: #ff3d8d;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
