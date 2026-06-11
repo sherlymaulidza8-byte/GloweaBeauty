@@ -1,423 +1,266 @@
-<!-- =========================
- GLOWEABEAUTY - INDEX.HTML
- Website Analisis Skincare Metode ORESTE
-========================= -->
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>GloweaBeauty</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- Bootstrap -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<title>GloweaBeauty - Analisis Skincare ORESTE</title>
 
-  <!-- Font -->
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
-  <style>
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#fdf7fa;
+}
 
-    *{
-      font-family: 'Poppins', sans-serif;
-    }
+.navbar{
+    background:#ffffff;
+}
 
-    body{
-      background: #fff7fb;
-    }
+.hero{
+    background:linear-gradient(rgba(255,255,255,.8),
+    rgba(255,255,255,.8)),
+    url("https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9");
+    background-size:cover;
+    background-position:center;
+    min-height:500px;
+    display:flex;
+    align-items:center;
+}
 
-    .navbar{
-      background: white;
-      box-shadow: 0 2px 10px rgba(0,0,0,0.08);
-    }
+.hero h1{
+    color:#e83e8c;
+    font-weight:bold;
+}
 
-    .navbar-brand{
-      font-size: 28px;
-      font-weight: 700;
-      color: #ff4f9a;
-    }
+.section-title{
+    color:#e83e8c;
+    font-weight:bold;
+}
 
-    .hero{
-      background: linear-gradient(
-      rgba(255,255,255,0.6),
-      rgba(255,255,255,0.6)),
-      url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?q=80&w=1200');
-      background-size: cover;
-      background-position: center;
-      height: 500px;
-      display: flex;
-      align-items: center;
-      text-align: center;
-    }
+.card{
+    border:none;
+    box-shadow:0 3px 10px rgba(0,0,0,.1);
+}
 
-    .hero h1{
-      font-size: 55px;
-      font-weight: 700;
-      color: #ff2e84;
-    }
+footer{
+    background:#e83e8c;
+    color:white;
+    padding:20px;
+}
+</style>
 
-    .hero p{
-      font-size: 18px;
-      color: #444;
-    }
-
-    .btn-pink{
-      background: #ff4f9a;
-      color: white;
-      border: none;
-      padding: 12px 25px;
-      border-radius: 30px;
-      transition: 0.3s;
-    }
-
-    .btn-pink:hover{
-      background: #ff2e84;
-      color: white;
-    }
-
-    .section-title{
-      text-align: center;
-      margin-top: 70px;
-      margin-bottom: 40px;
-    }
-
-    .section-title h2{
-      color: #ff2e84;
-      font-weight: 700;
-    }
-
-    .card{
-      border: none;
-      border-radius: 20px;
-      overflow: hidden;
-      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
-      transition: 0.3s;
-    }
-
-    .card:hover{
-      transform: translateY(-8px);
-    }
-
-    .card img{
-      height: 250px;
-      object-fit: cover;
-    }
-
-    .table{
-      background: white;
-      border-radius: 15px;
-      overflow: hidden;
-    }
-
-    footer{
-      margin-top: 80px;
-      background: #ff4f9a;
-      color: white;
-      padding: 25px;
-      text-align: center;
-    }
-
-  </style>
 </head>
-
 <body>
 
 <!-- NAVBAR -->
-<nav class="navbar navbar-expand-lg sticky-top">
-  <div class="container">
+<nav class="navbar navbar-expand-lg shadow-sm">
+<div class="container">
 
-    <a class="navbar-brand" href="#">
-      GloweaBeauty
-    </a>
+<a class="navbar-brand fw-bold text-danger" href="#">
+GloweaBeauty
+</a>
 
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
-      <span class="navbar-toggler-icon"></span>
-    </button>
+<button class="navbar-toggler"
+data-bs-toggle="collapse"
+data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
 
-    <div class="collapse navbar-collapse" id="menu">
+<div class="collapse navbar-collapse" id="menu">
 
-      <ul class="navbar-nav ms-auto">
+<ul class="navbar-nav ms-auto">
 
-        <li class="nav-item">
-          <a class="nav-link" href="#">Home</a>
-        </li>
+<li class="nav-item">
+<a class="nav-link" href="#home">Beranda</a>
+</li>
 
-        <li class="nav-item">
-          <a class="nav-link" href="#produk">Produk</a>
-        </li>
+<li class="nav-item">
+<a class="nav-link" href="#tentang">Tentang</a>
+</li>
 
-        <li class="nav-item">
-          <a class="nav-link" href="#analisis">Analisis</a>
-        </li>
+<li class="nav-item">
+<a class="nav-link" href="#kriteria">Kriteria</a>
+</li>
 
-        <li class="nav-item">
-          <a class="nav-link" href="#ranking">Ranking</a>
-        </li>
+<li class="nav-item">
+<a class="nav-link" href="#alternatif">Alternatif</a>
+</li>
 
-      </ul>
+<li class="nav-item">
+<a class="nav-link" href="#hasil">Hasil</a>
+</li>
 
-    </div>
+</ul>
 
-  </div>
+</div>
+</div>
 </nav>
 
 <!-- HERO -->
-<section class="hero">
+<section class="hero" id="home">
 
-  <div class="container">
+<div class="container text-center">
 
-    <h1>
-      GloweaBeauty
-    </h1>
+<h1>
+Analisis Perbandingan Kandungan Skincare
+Untuk Mencerahkan Kulit
+</h1>
 
-    <p>
-      Sistem Pendukung Keputusan Pemilihan Skincare 
-      untuk Mencerahkan Kulit Menggunakan Metode ORESTE
-    </p>
+<p class="lead">
+Menggunakan Metode ORESTE
+</p>
 
-    <button class="btn btn-pink mt-3">
-      Lihat Analisis
-    </button>
-
-  </div>
+</div>
 
 </section>
 
-<!-- PRODUK -->
-<section id="produk">
+<!-- TENTANG -->
+<section class="container py-5" id="tentang">
 
-  <div class="container">
+<h2 class="section-title">
+Tentang Penelitian
+</h2>
 
-    <div class="section-title">
-      <h2>Produk Skincare</h2>
-      <p>Rekomendasi skincare populer</p>
-    </div>
-
-    <div class="row g-4">
-
-      <!-- CARD 1 -->
-      <div class="col-md-4">
-
-        <div class="card">
-
-          <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?q=80&w=800" class="card-img-top">
-
-          <div class="card-body">
-
-            <h5>Scarlett Brightly Serum</h5>
-
-            <p>
-              Mengandung Niacinamide & Glutathione
-            </p>
-
-            <button class="btn btn-pink">
-              Detail
-            </button>
-
-          </div>
-
-        </div>
-
-      </div>
-
-      <!-- CARD 2 -->
-      <div class="col-md-4">
-
-        <div class="card">
-
-          <img src="https://images.unsplash.com/photo-1556228578-dd6c8dd8141d?q=80&w=800" class="card-img-top">
-
-          <div class="card-body">
-
-            <h5>Somethinc Serum</h5>
-
-            <p>
-              Mengandung Niacinamide tinggi
-            </p>
-
-            <button class="btn btn-pink">
-              Detail
-            </button>
-
-          </div>
-
-        </div>
-
-      </div>
-
-      <!-- CARD 3 -->
-      <div class="col-md-4">
-
-        <div class="card">
-
-          <img src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?q=80&w=800" class="card-img-top">
-
-          <div class="card-body">
-
-            <h5>Glad2Glow</h5>
-
-            <p>
-              Membantu mencerahkan kulit wajah
-            </p>
-
-            <button class="btn btn-pink">
-              Detail
-            </button>
-
-          </div>
-
-        </div>
-
-      </div>
-
-    </div>
-
-  </div>
+<p>
+Website ini digunakan untuk menganalisis dan
+membandingkan kandungan skincare yang
+berfungsi mencerahkan kulit menggunakan
+metode ORESTE sebagai sistem pendukung
+keputusan.
+</p>
 
 </section>
 
-<!-- ANALISIS -->
-<section id="analisis">
+<!-- KRITERIA -->
+<section class="container py-5" id="kriteria">
 
-  <div class="container">
+<h2 class="section-title">
+Data Kriteria
+</h2>
 
-    <div class="section-title">
+<table class="table table-bordered">
 
-      <h2>Data Analisis ORESTE</h2>
+<thead class="table-danger">
+<tr>
+<th>Kode</th>
+<th>Kriteria</th>
+<th>Bobot</th>
+</tr>
+</thead>
 
-      <p>
-        Perbandingan kandungan skincare
-      </p>
+<tbody>
+<tr>
+<td>C1</td>
+<td>Vitamin C</td>
+<td>0.30</td>
+</tr>
 
-    </div>
+<tr>
+<td>C2</td>
+<td>Niacinamide</td>
+<td>0.25</td>
+</tr>
 
-    <div class="table-responsive">
+<tr>
+<td>C3</td>
+<td>Retinol</td>
+<td>0.10</td>
+</tr>
 
-      <table class="table table-bordered text-center align-middle">
+<tr>
+<td>C4</td>
+<td>Alpha Arbutin</td>
+<td>0.20</td>
+</tr>
 
-        <thead class="table-danger">
+<tr>
+<td>C5</td>
+<td>Glutathione</td>
+<td>0.15</td>
+</tr>
 
-          <tr>
-            <th>Produk</th>
-            <th>Niacinamide</th>
-            <th>Vitamin C</th>
-            <th>Alpha Arbutin</th>
-            <th>Harga</th>
-            <th>Rating</th>
-          </tr>
+</tbody>
 
-        </thead>
-
-        <tbody>
-
-          <tr>
-            <td>Scarlett</td>
-            <td>9</td>
-            <td>8</td>
-            <td>7</td>
-            <td>8</td>
-            <td>9</td>
-          </tr>
-
-          <tr>
-            <td>Somethinc</td>
-            <td>10</td>
-            <td>9</td>
-            <td>8</td>
-            <td>7</td>
-            <td>9</td>
-          </tr>
-
-          <tr>
-            <td>Glad2Glow</td>
-            <td>8</td>
-            <td>8</td>
-            <td>9</td>
-            <td>9</td>
-            <td>8</td>
-          </tr>
-
-        </tbody>
-
-      </table>
-
-    </div>
-
-  </div>
+</table>
 
 </section>
 
-<!-- RANKING -->
-<section id="ranking">
+<!-- ALTERNATIF -->
+<section class="container py-5" id="alternatif">
 
-  <div class="container">
+<h2 class="section-title">
+Data Alternatif
+</h2>
 
-    <div class="section-title">
+<table class="table table-striped">
 
-      <h2>Hasil Ranking ORESTE</h2>
+<thead class="table-danger">
 
-      <p>
-        Produk terbaik berdasarkan perhitungan
-      </p>
+<tr>
+<th>No</th>
+<th>Produk</th>
+</tr>
 
-    </div>
+</thead>
 
-    <div class="table-responsive">
+<tbody>
 
-      <table class="table table-bordered text-center">
+<tr><td>1</td><td>Garnier Bright Complete Serum</td></tr>
+<tr><td>2</td><td>Wardah C-Defense Serum</td></tr>
+<tr><td>3</td><td>Somethinc Vitamin C Serum</td></tr>
+<tr><td>4</td><td>Skintific Vitamin C Serum</td></tr>
+<tr><td>5</td><td>Garnier Vitamin C Day Cream</td></tr>
+<tr><td>6</td><td>Somethinc Niacinamide Serum</td></tr>
+<tr><td>7</td><td>The Ordinary Niacinamide 10%</td></tr>
+<tr><td>8</td><td>Skintific Niacinamide Moisturizer</td></tr>
+<tr><td>9</td><td>Wardah Niacinamide Day Cream</td></tr>
+<tr><td>10</td><td>Implora Niacinamide Moisturizer</td></tr>
+<tr><td>11</td><td>Somethinc Retinol Serum</td></tr>
+<tr><td>12</td><td>Olay Retinol Night Cream</td></tr>
+<tr><td>13</td><td>Skintific Retinol Serum</td></tr>
+<tr><td>14</td><td>Avoskin Retinol Ampoule</td></tr>
+<tr><td>15</td><td>L'Oreal Retinol Night Serum</td></tr>
+<tr><td>16</td><td>Somethinc Alpha Arbutin Serum</td></tr>
+<tr><td>17</td><td>The Ordinary Alpha Arbutin Serum</td></tr>
+<tr><td>18</td><td>Skintific Alpha Arbutin Serum</td></tr>
+<tr><td>19</td><td>Scarlett Whitening Serum</td></tr>
+<tr><td>20</td><td>MS Glow Whitening Cream</td></tr>
 
-        <thead class="table-danger">
+</tbody>
 
-          <tr>
-            <th>Ranking</th>
-            <th>Produk</th>
-            <th>Skor</th>
-          </tr>
-
-        </thead>
-
-        <tbody>
-
-          <tr>
-            <td>1</td>
-            <td>Somethinc</td>
-            <td>92</td>
-          </tr>
-
-          <tr>
-            <td>2</td>
-            <td>Scarlett</td>
-            <td>89</td>
-          </tr>
-
-          <tr>
-            <td>3</td>
-            <td>Glad2Glow</td>
-            <td>85</td>
-          </tr>
-
-        </tbody>
-
-      </table>
-
-    </div>
-
-  </div>
+</table>
 
 </section>
 
-<!-- FOOTER -->
-<footer>
+<!-- HASIL -->
+<section class="container py-5" id="hasil">
 
-  <h5>GloweaBeauty</h5>
+<h2 class="section-title">
+Hasil Ranking ORESTE
+</h2>
 
-  <p>
-    Website Analisis Skincare Menggunakan Metode ORESTE
-  </p>
+<div class="alert alert-info">
+
+Data hasil ranking akan ditampilkan
+setelah proses perhitungan ORESTE selesai.
+
+</div>
+
+</section>
+
+<footer class="text-center">
+
+<h5>GloweaBeauty</h5>
+
+<p>
+Analisis Perbandingan Kandungan Skincare
+Untuk Mencerahkan Kulit Menggunakan Metode ORESTE
+</p>
 
 </footer>
 
-<!-- BOOTSTRAP JS -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
